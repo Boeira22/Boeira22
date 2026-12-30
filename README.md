@@ -1,6 +1,6 @@
 # Olá, eu sou o Eduardo Boeira 👋
 
-Estudante de **Ciência da Computação na PUCRS** (4º semestre), em Porto Alegre/RS.
+Estudante de **Ciência da Computação na PUCRS** (5º semestre), em Porto Alegre/RS.
 Busco um **estágio em desenvolvimento de software**, com foco em **backend e banco de dados**.
 
 🇺🇸 *Computer Science student at PUCRS (Brazil), looking for a backend development internship.*
